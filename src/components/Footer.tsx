@@ -1,11 +1,5 @@
 import Link from "next/link";
-import {
-  CLUSTERS,
-  OWNER_EMAIL,
-  OWNER_LOCATION,
-  OWNER_NAME,
-  SITE_DOMAIN,
-} from "@/lib/site";
+import { CLUSTERS, SITE_DOMAIN } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -100,22 +94,22 @@ export default function Footer() {
                 </Link>
               </li>
             </ul>
-            <p className="mt-5 text-xs text-stone-500">
-              Published by {OWNER_NAME} · {OWNER_LOCATION} ·{" "}
-              <a
-                href={`mailto:${OWNER_EMAIL}`}
-                className="underline hover:text-stone-300"
+            <p className="mt-5 text-xs leading-relaxed text-stone-300">
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-amber-400 underline decoration-amber-500/60 underline-offset-2 transition hover:text-white"
               >
-                {OWNER_EMAIL}
-              </a>
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
             </p>
           </div>
         </div>
 
         <div className="mt-10 border-t border-stone-800 pt-6 flex flex-wrap items-center justify-between gap-4 text-xs text-stone-500">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Owned by {OWNER_NAME}.
-            All rights reserved.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. All rights reserved.
           </p>
           <p>
             <a

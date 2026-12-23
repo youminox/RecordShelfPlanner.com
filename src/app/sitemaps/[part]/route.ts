@@ -28,6 +28,7 @@ export async function GET(
       "privacy-policy",
       "terms-of-service",
       "legal-notice",
+      "carlos-eden-lingan-borja",
       "contact",
     ]) {
       urls.push({

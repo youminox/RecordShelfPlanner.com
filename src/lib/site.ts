@@ -4,7 +4,7 @@ export const SITE_URL = "https://recordshelfplanner.com";
 export const SITE_TAGLINE =
   "Empirical Vinyl Record Shelf Space Calculator & Archival Storage Guide";
 export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
-export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_NAME = "CARLOS EDEN LINGAN BORJA";
 export const OWNER_LOCATION = "Lima, Peru";
 export const OWNER_EMAIL = "info@charlielingan.com";
 export const LAST_DATA_VERIFIED = "2026-12-10";
